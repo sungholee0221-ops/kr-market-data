@@ -1,0 +1,12 @@
+{
+ "status": "ok",
+ "last_daily_close": "2026-12-30",
+ "universe": 366,
+ "universe_month": "2027-01",
+ "sources": {
+  "daily_api": 366
+ },
+ "failures": {},
+ "updated_kst": "2027-01-02T03:34:43+09:00",
+ "start": "2005-01-01"
+}
